@@ -1,0 +1,23 @@
+聽煞 (ting sha)
+
+1. Bỏ file vào, đúng tên:
+   assets/model/wheel.glb            file wheel 3D (đổi tên file .glb của bạn thành wheel.glb)
+   assets/sounds                     đã có đủ: 1.wav đến 6.wav là A1 đến A6, và alien.wav
+2. Mở thư mục này bằng VS Code, bấm Trust, bấm Go Live. Đừng bấm đúp index.html.
+3. Muốn xem nhanh: thêm ?fast vào cuối địa chỉ (chạy nhanh 6 lần, chỉ để xem hình, không né kịp đâu).
+
+Phím: mũi tên = xoay, R = chơi lại, G = mở bảng hướng dẫn, H = ẩn chữ, F = toàn màn hình.
+
+Trong config.js:
+Wheel dựng đứng: modelTilt 90 hoặc -90. Úp ngược: modelFlip true. Không khớp tên đường: modelTurn.
+Khó quá: giảm alienSpeed, hoặc tăng patience. Dễ quá: làm ngược lại.
+Chữ trong bảng hướng dẫn: guide. Máy giật: giảm pieces còn 8000, vẫn giật thì để dots: 0.
+Nền rối quá: tăng dots lên 12 cho chấm to và thưa hơn.
+
+NHÌN THẤY GÌ = NGHĨA LÀ GÌ (để giải thích):
+Vòng collage ngoài   = đồ vật ở ngã sáu
+6 vòng tròn ở giữa   = tiếng của 6 đường, chồng lên nhau
+Đồ biến mất ở ngoài  = hiện ra trong vòng của đúng đường đó, và đường đó mất tiếng dần
+Chỗ chồng lên nhau   = đồ của nhiều đường trộn lại, đó là thân alien
+Vòng nở ra tới ▼     = tầm của nó lan tới mình, màu hồng là đang chạm
+Chấm chạy ra ở nền   = chính tiếng alien: hồng là tiếng trầm, xanh là tiếng lạo xạo, im thì trống
